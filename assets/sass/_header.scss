@@ -10,6 +10,10 @@ header {
   border-bottom: 1px solid $gray-100;
   background-color: $white;
 
+  a {
+    color: $black;
+  }
+
   &.opened {
     z-index: 10;
   }

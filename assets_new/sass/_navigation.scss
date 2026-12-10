@@ -46,7 +46,6 @@ nav {
           }
 
           &:hover {
-
             a,
             i {
               color: $primary;
@@ -57,9 +56,8 @@ nav {
             &.sns {
               &-facebook {
                 &:hover {
-
-                  >i,
-                  >span {
+                  > i,
+                  > span {
                     color: $facebook;
                   }
                 }
@@ -67,9 +65,8 @@ nav {
 
               &-line {
                 &:hover {
-
-                  >i,
-                  >span {
+                  > i,
+                  > span {
                     color: $line;
                   }
                 }
@@ -88,10 +85,9 @@ nav {
         &.now {
           background-color: $primary;
 
-          >.li__group {
-
-            >a,
-            >i {
+          > .li__group {
+            > a,
+            > i {
               color: $white;
             }
           }
@@ -102,7 +98,7 @@ nav {
         padding: 20px;
 
         li {
-          +li {
+          + li {
             margin-top: 20px;
           }
 
@@ -113,31 +109,56 @@ nav {
           }
         }
       }
+
+      &.cw-subscription-refer {
+        .li__group {
+          a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.625rem;
+
+            img {
+              height: 2rem;
+              aspect-ratio: 1 / 1;
+              object-fit: cover;
+            }
+
+            span {
+              flex-grow: 1;
+            }
+
+            i {
+              color: #003b82;
+            }
+          }
+        }
+      }
     }
 
-    >ul {
-      +ul {
+    > ul {
+      + ul {
         border-top: 1px solid $gray-200;
       }
 
-      >li {
+      > li {
         .li__group {
           position: relative;
 
-          >a {
+          > a {
             display: flex;
             width: 100%;
             padding: 17px 25px;
             align-items: center;
 
             &.sns {
-              i+span {
+              i + span {
                 margin-left: 5px;
               }
             }
           }
 
-          >i.more {
+          > i.more {
             position: absolute;
             top: 0;
             right: 0;
@@ -152,13 +173,13 @@ nav {
           }
         }
 
-        >ul {
+        > ul {
           display: none;
           background-color: $gray-100;
 
-          >li {
+          > li {
             .li__group {
-              >a {
+              > a {
                 padding: 17px 50px;
               }
             }
@@ -193,7 +214,7 @@ nav {
     opacity: 1 !important;
   }
 
-  >ul {
+  > ul {
     &.desktop {
       @media screen and (max-width: 767px) {
         display: none;
@@ -247,7 +268,6 @@ aside.menubar--left {
         }
 
         &:hover {
-
           a,
           i {
             color: $primary;
@@ -258,9 +278,8 @@ aside.menubar--left {
           &.sns {
             &-facebook {
               &:hover {
-
-                >i,
-                >span {
+                > i,
+                > span {
                   color: $facebook;
                 }
               }
@@ -268,9 +287,8 @@ aside.menubar--left {
 
             &-line {
               &:hover {
-
-                >i,
-                >span {
+                > i,
+                > span {
                   color: $line;
                 }
               }
@@ -281,12 +299,11 @@ aside.menubar--left {
     }
   }
 
-  >ul {
-
+  > ul {
     // + ul {
     // 	border-top: 1px solid $gray-200;
     // }
-    >li {
+    > li {
       .li__group {
         position: relative;
 
@@ -299,19 +316,19 @@ aside.menubar--left {
           }
         }
 
-        >a {
+        > a {
           width: 100%;
           padding: 15px 25px;
           line-height: 1.25;
 
           &.sns {
-            i+span {
+            i + span {
               margin-left: 5px;
             }
           }
         }
 
-        >i.more {
+        > i.more {
           position: absolute;
           top: 0;
           right: 0;
@@ -327,22 +344,22 @@ aside.menubar--left {
       }
 
       &.now {
-        >.li__group {
+        > .li__group {
           background-color: $primary;
 
-          >a,
-          >i {
+          > a,
+          > i {
             color: $white;
           }
         }
       }
 
-      >ul {
+      > ul {
         display: none;
 
-        >li {
+        > li {
           .li__group {
-            >a {
+            > a {
               padding: 15px 20px 15px 50px;
             }
           }
@@ -380,22 +397,22 @@ aside.menubar--left {
     }
   }
 
-  >ul {
+  > ul {
     width: 1280px;
     @include listrest(0 auto, 0, none);
     font-size: 0;
 
-    >li {
+    > li {
       position: relative;
       display: inline-block;
       width: calc(100% / 10);
       font-size: 1rem;
 
-      >a:hover {
+      > a:hover {
         color: $primary;
       }
 
-      >ul {
+      > ul {
         position: absolute;
         display: none;
         top: 100%;
@@ -425,7 +442,7 @@ aside.menubar--left {
         }
       }
 
-      &:hover>ul {
+      &:hover > ul {
         display: block;
         opacity: 1;
       }

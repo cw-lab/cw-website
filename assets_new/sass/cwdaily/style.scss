@@ -980,10 +980,10 @@ footer {
 
 .bluebtn {
   width: 100%;
-  margin: auto;
+  display: flex;
+  justify-content: center;
 
   a {
-    width: 290px;
     font-size: 18px;
     background-color: #87e2ff;
     color: #000;
@@ -991,13 +991,14 @@ footer {
     line-height: 60px;
     text-align: center;
     border: 1px solid #87e2ff;
-    display: block;
-    margin: auto;
+    display: inline-block;
+    padding: 0 100px;
+    box-sizing: border-box;
+    height: 60px;
 
     @media screen and (max-width: 768px) {
-      font-size: 18px;
-      width: 180px;
-      line-height: 50px;
+      padding: 0;
+      width: 100%;
     }
 
     &:hover {
@@ -1342,11 +1343,11 @@ footer {
         }
       }
 
-      &.blue {
+      &.bundle {
         position: relative;
-        background: linear-gradient(104deg, #bbf7ff -0.03%, #52cef5 99.97%);
         display: block;
         overflow: hidden;
+        padding: 60px 40px;
 
         @media screen and (max-width: 650px) {
           padding: 20px;
@@ -1361,111 +1362,31 @@ footer {
           padding-bottom: 0;
 
           @media screen and (max-width: 800px) {
-            margin-bottom: 20px;
+            margin-bottom: 16px;
           }
 
           &::before {
             display: none;
           }
-
-          span {
-            @media screen and (max-width: 650px) {
-              display: block;
-            }
-          }
         }
-
-        img {
-          width: 168px;
-          display: block;
-          margin: auto;
-          margin-bottom: 40px;
-          position: relative;
-
-          @media screen and (max-width: 650px) {
-            display: none;
-          }
+        .btn:hover,
+        .btn:focus {
+          color: #fff;
         }
-
-        .downloadbtn {
-          width: 185px;
-          margin: auto;
-          position: relative;
-
-          a {
-            font-size: 16px;
-            line-height: 1.5;
-            padding: 16px 0;
-            width: 100%;
-            text-align: center;
-            background-color: #373737;
-            color: #fff;
-            display: block;
-
-            &:hover {
-              background-color: #000;
-            }
-          }
-        }
-
-        .motionbg {
-          position: absolute;
-          width: 100%;
-          height: 100%;
-          left: 0;
-          top: 0;
-          overflow: hidden;
-          border-radius: 30px;
-
+        .plan__title__switch {
+          margin-bottom: 60px;
           @media screen and (max-width: 800px) {
-            border-radius: 20px;
+            margin-bottom: 16px;
           }
-
-          span {
-            position: absolute;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-repeat: no-repeat;
-            background-size: contain;
-            mix-blend-mode: soft-light;
-
-            &:nth-child(1) {
-              background-image: url(../../img/cwdaily/bluebg_left1.png);
-              background-position: left bottom;
-
-              @media screen and (max-width: 650px) {
-                background-image: url(../../img/cwdaily/bluebg_left1-mb.png);
-              }
-            }
-
-            &:nth-child(2) {
-              background-image: url(../../img/cwdaily/bluebg_left2.png);
-              background-position: left bottom;
-              mix-blend-mode: normal;
-
-              @media screen and (max-width: 650px) {
-                background-image: url(../../img/cwdaily/bluebg_left2-mb.png);
-              }
-            }
-
-            &:nth-child(3) {
-              background-image: url(../../img/cwdaily/bluebg_right1.png);
-              background-position: right top;
-
-              @media screen and (max-width: 650px) {
-                background-image: url(../../img/cwdaily/bluebg_right1-mb.png);
-              }
-            }
-
-            &:nth-child(4) {
-              background-image: url(../../img/cwdaily/bluebg_right2.png);
-              background-position: right top;
-
-              @media screen and (max-width: 650px) {
-                background-image: url(../../img/cwdaily/bluebg_right2-mb.png);
-              }
+        }
+        .plan__list {
+          @media screen and (max-width: 1024px) {
+            flex-direction: column;
+          }
+          .plan__card {
+            max-width: 310px;
+            @media screen and (max-width: 1024px) {
+              max-width: 100%;
             }
           }
         }

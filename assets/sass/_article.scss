@@ -1,15 +1,15 @@
-@import "_variable";
-@import "_search";
-@import "article/_ad";
-@import "article/_breaking";
-@import "article/_storyLine";
-@import "article/_player";
-@import "article/_lazyload";
-@import "article/_bottombar";
-@import "article/_openInApp";
-@import "_bulletin";
-@import "article/_fullscreen";
-@import "article/_paywall";
+@import '_variable';
+@import '_search';
+@import 'article/_ad';
+@import 'article/_breaking';
+@import 'article/_storyLine';
+@import 'article/_player';
+@import 'article/_lazyload';
+@import 'article/_bottombar';
+@import 'article/_openInApp';
+@import '_bulletin';
+@import 'article/_fullscreen';
+@import 'article/_paywall';
 
 .breadcrumb {
   font-size: 0;
@@ -17,9 +17,9 @@
   li {
     display: inline-block;
 
-    +li {
+    + li {
       &::before {
-        @include beforeafter(">", inline);
+        @include beforeafter('>', inline);
         padding-left: 5px;
         padding-right: 5px;
         font-size: 0.875rem;
@@ -134,22 +134,22 @@
   }
 }
 
-.preface>* {
+.preface > * {
   font-size: 1.125em;
   line-height: 1.7;
 }
 
-@import "article/_function";
-@import "article/_detail";
+@import 'article/_function';
+@import 'article/_detail';
 
 .article__content {
-  @import "article/_content";
+  @import 'article/_content';
 }
 
-@import "article/_box";
-@import "article/_next";
-@import "article/_extended";
-@import "article/_keyword";
+@import 'article/_box';
+@import 'article/_next';
+@import 'article/_extended';
+@import 'article/_keyword';
 
 article {
   a {
@@ -173,7 +173,7 @@ article {
     }
 
     &::after {
-      @include beforeafter("", block);
+      @include beforeafter('', block);
       position: absolute;
       top: 0px;
       left: -20px;
@@ -190,7 +190,6 @@ article {
   }
 
   &.article__level--1 {
-
     h1,
     .h1 {
       font-size: 2rem;
@@ -218,7 +217,7 @@ article {
 
     .breadcrumb {
       li {
-        +li {
+        + li {
           &::before {
             font-size: 1.125rem;
           }
@@ -239,34 +238,32 @@ article {
     }
 
     .article__detail {
-      >ul {
+      > ul {
         li {
-          >span {
+          > span {
             font-size: 1.125rem;
           }
 
-          >.author--item {
-
+          > .author--item {
             a,
             span {
               font-size: 1.125rem;
             }
 
-            +.author--item::before {
+            + .author--item::before {
               font-size: 1.125rem;
             }
           }
         }
       }
 
-      >ul.article__author {
+      > ul.article__author {
         li::after {
           font-size: 1.125rem;
         }
       }
 
-      >ul.article__assort {
-
+      > ul.article__assort {
         a,
         span {
           font-size: 1.125rem;
@@ -282,12 +279,11 @@ article {
       font-size: 1.125rem;
     }
 
-    .preface>* {
+    .preface > * {
       font-size: 1.375rem;
     }
 
     .article__content {
-
       p,
       ul,
       ol,
@@ -316,7 +312,6 @@ article {
   }
 
   &.article__level--2 {
-
     h1,
     .h1 {
       font-size: 2.25rem;
@@ -344,7 +339,7 @@ article {
 
     .breadcrumb {
       li {
-        +li {
+        + li {
           &::before {
             font-size: 1.375rem;
           }
@@ -365,34 +360,32 @@ article {
     }
 
     .article__detail {
-      >ul {
+      > ul {
         li {
-          >span {
+          > span {
             font-size: 1.375rem;
           }
 
-          >.author--item {
-
+          > .author--item {
             a,
             span {
               font-size: 1.375rem;
             }
 
-            +.author--item::before {
+            + .author--item::before {
               font-size: 1.375rem;
             }
           }
         }
       }
 
-      >ul.article__author {
+      > ul.article__author {
         li::after {
           font-size: 1.375rem;
         }
       }
 
-      >ul.article__assort {
-
+      > ul.article__assort {
         a,
         span {
           font-size: 1.375rem;
@@ -408,12 +401,11 @@ article {
       font-size: 1.375rem;
     }
 
-    .preface>* {
+    .preface > * {
       font-size: 1.625rem;
     }
 
     .article__content {
-
       p,
       ul,
       ol,
@@ -462,7 +454,6 @@ article {
   &.article__recommend--default {
     .card__group {
       .card__item {
-
         &:nth-child(7),
         &:nth-child(8) {
           display: none;
@@ -474,7 +465,7 @@ article {
   &.article__recommend--algorithm {
     .card__group {
       .card__item {
-        &:nth-child(3n+1) {
+        &:nth-child(3n + 1) {
           margin-left: 0px;
         }
 
@@ -499,10 +490,10 @@ article {
   }
 }
 
-@import "article/_card";
+@import 'article/_card';
 
 .article__page {
-  header .container>.item.item--right>.btn--black {
+  header .container > .item.item--right > .btn--black {
     display: none !important;
   }
 
@@ -523,7 +514,7 @@ article {
 
       .card__body {
         display: inline-block;
-        vertical-align: middle;
+        vertical-align: top;
         width: calc(100% - 110px);
         padding-left: 20px;
 
@@ -538,7 +529,7 @@ article {
     overflow: hidden;
 
     &::after {
-      @include beforeafter("", block);
+      @include beforeafter('', block);
       width: 100%;
       padding-top: 66.984127%;
     }
@@ -566,8 +557,8 @@ article {
     }
   }
 
-  @import "article/_list";
-  @import "article/_idlebox";
+  @import 'article/_list';
+  @import 'article/_idlebox';
 
   footer {
     padding-bottom: 70px;
@@ -643,6 +634,6 @@ article {
   }
 }
 
-@import "article/_newsletter";
-@import "article/_gift";
-@import "article/financial-evening";
+@import 'article/_newsletter';
+@import 'article/_gift';
+@import 'article/financial-evening';
